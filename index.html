@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="Salman Farsi — Beyond Roads, Beyond Limits. A personal space for motorcycles, journeys and moments worth remembering.">
+<title>Salman Farsi — Beyond Roads, Beyond Limits</title>
+<style>
+:root{--bg:#090909;--panel:#111;--text:#f4f1eb;--muted:#aaa49b;--orange:#ff6b24;--line:#282522}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:absolute;top:0;left:0;width:100%;z-index:5;padding:0 max(22px,calc((100% - 1160px)/2));background:#090909a8;backdrop-filter:blur(12px)}
+.brand{font-weight:900;letter-spacing:.13em;font-size:14px}.brand span{color:var(--orange)}.navlinks{display:flex;gap:27px;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:#d3cec6}.navlinks a:hover{color:var(--orange)}
+.hero{min-height:760px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#070707 0%,#070707e8 36%,#07070755 75%,#07070788),url('assets/ride-06.jpeg') center 40%/cover}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:180px;background:linear-gradient(transparent,var(--bg))}
+.hero-inner{position:relative;z-index:1;padding:150px 0 120px}.eyebrow{color:var(--orange);font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:800}
+h1{font-size:clamp(58px,10vw,122px);line-height:.9;letter-spacing:-.07em;margin:20px 0 24px;font-weight:950;text-transform:uppercase;max-width:800px}
+h1 span{color:var(--orange)}.tagline{font-size:clamp(17px,2vw,22px);color:#ddd6cc;letter-spacing:.02em;margin:0 0 34px}
+.cta{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--orange);padding:14px 20px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;transition:.2s}.cta:hover{background:var(--orange);color:#090909}
+.scroll{position:absolute;bottom:42px;left:0;color:#aaa;font-size:10px;letter-spacing:.25em;text-transform:uppercase;z-index:2}
+section{padding:110px 0;border-top:1px solid var(--line)}.section-top{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:42px}
+.kicker{font-size:10px;color:var(--orange);letter-spacing:.25em;text-transform:uppercase;font-weight:800}
+h2{font-size:clamp(38px,6vw,68px);line-height:1;margin:12px 0 0;letter-spacing:-.055em;text-transform:uppercase}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.about-copy{font-size:18px;color:#c5bfb6;max-width:650px}.about-copy strong{color:#fff}.about-note{border-left:2px solid var(--orange);padding:8px 0 8px 25px;color:#aaa;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px}.stat{border-top:1px solid var(--line);padding-top:15px}.stat b{display:block;font-size:25px;color:var(--orange)}.stat small{color:#888;font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+.feature{display:grid;grid-template-columns:1fr 1fr;min-height:430px;background:var(--panel);border:1px solid var(--line)}.feature img{width:100%;height:100%;min-height:430px;object-fit:cover}.feature-copy{padding:clamp(30px,5vw,65px);display:flex;flex-direction:column;justify-content:center}.feature-copy p{color:var(--muted);max-width:430px}.feature-copy h3{font-size:clamp(32px,4vw,50px);line-height:1.02;margin:12px 0;letter-spacing:-.04em;text-transform:uppercase}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.shot{margin:0;position:relative;overflow:hidden;background:#171717;min-height:220px}.shot:nth-child(1),.shot:nth-child(5),.shot:nth-child(8){grid-column:span 7}.shot:nth-child(2),.shot:nth-child(4),.shot:nth-child(6),.shot:nth-child(7),.shot:nth-child(9),.shot:nth-child(10){grid-column:span 5}.shot img{width:100%;height:100%;min-height:260px;max-height:440px;object-fit:cover;display:block;transition:transform .6s;filter:saturate(.85)}.shot:hover img{transform:scale(1.045)}.shot figcaption{position:absolute;bottom:0;left:0;right:0;padding:45px 20px 17px;background:linear-gradient(transparent,#000b);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.quote{padding:90px 0;text-align:center}.quote p{font-size:clamp(28px,5vw,56px);line-height:1.1;letter-spacing:-.04em;max-width:850px;margin:18px auto}.quote p span{color:var(--orange)}
+.contact{background:#101010}.contact-row{display:flex;justify-content:space-between;align-items:center;gap:35px}.contact h2{max-width:650px}.contact p{color:var(--muted)}.contact-links{display:flex;gap:12px;flex-wrap:wrap}
+footer{padding:28px 0;color:#777;font-size:10px;letter-spacing:.13em;text-transform:uppercase}.foot{display:flex;justify-content:space-between;gap:20px}
+@media(max-width:760px){.navlinks{gap:12px;font-size:9px}.navlinks a:nth-child(2),.navlinks a:nth-child(3){display:none}.hero{min-height:680px;background-position:58% center}.about-grid,.feature{grid-template-columns:1fr}.feature img{min-height:280px;max-height:380px}.section-top{display:block}.section-top>p{color:var(--muted)}.gallery{gap:9px}.shot:nth-child(n){grid-column:span 6}.shot img{min-height:210px}.contact-row{display:block}.contact-links{margin-top:25px}.foot{display:block}.foot span{display:block;margin-top:8px}}
+</style>
+</head>
+<body>
+<nav><a class="brand" href="#home">SALMAN<span>.</span> FARSI</a><div class="navlinks"><a href="#about">About</a><a href="#rides">Rides</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div></nav>
+<header class="hero" id="home"><div class="wrap hero-inner"><div class="eyebrow">Personal journal / Bangladesh</div><h1>Beyond<br>Roads<span>.</span><br>Beyond<br>Limits<span>.</span></h1><p class="tagline">Beyond Roads, Beyond Limits.</p><a class="cta" href="#gallery">Explore the journey <span>↘</span></a></div><div class="wrap scroll">Scroll to explore&nbsp; ↓</div></header>
+<main>
+<section id="about"><div class="wrap"><div class="section-top"><div><div class="kicker">01 / The person behind the helmet</div><h2>About me<span style="color:var(--orange)">.</span></h2></div></div><div class="about-grid"><div><p class="about-copy">I’m <strong>Salman Farsi</strong> — a CSE student, motorcycle enthusiast, and someone who finds a different kind of freedom on the open road. I love discovering new places, taking the long way when the view is worth it, and keeping the memories along the way.</p><div class="stats"><div class="stat"><b>01</b><small>Open road mindset</small></div><div class="stat"><b>∞</b><small>Places to explore</small></div><div class="stat"><b>NS</b><small>My ride</small></div></div></div><div class="about-note">Not every journey needs a destination. Sometimes the best part is simply being out there — engine running, helmet on, and the horizon ahead.</div></div></div></section>
+<section id="rides"><div class="wrap"><div class="section-top"><div><div class="kicker">02 / Two wheels, countless stories</div><h2>Made for the ride<span style="color:var(--orange)">.</span></h2></div></div><div class="feature"><img src="assets/ride-02.jpeg" alt="Blue motorcycles on a beach"><div class="feature-copy"><div class="kicker">The machine / The escape</div><h3>One road.<br>Many stories.</h3><p>From familiar roads to unfamiliar landscapes, every ride brings a new perspective. The blue Pulsar NS is part of the journey — not just the way to get there.</p><a class="cta" href="#gallery">View ride moments ↘</a></div></div></div></section>
+<section id="gallery"><div class="wrap"><div class="section-top"><div><div class="kicker">03 / Frames from the road</div><h2>Photo journal<span style="color:var(--orange)">.</span></h2></div><p style="max-width:280px;color:var(--muted);font-size:13px">A collection of roads, landscapes, stops, and moments worth keeping.</p></div><div class="gallery">
+<figure class="shot"><img loading="lazy" src="assets/ride-01.jpeg" alt="Between the boats and the open road"><figcaption>Between the boats and the open road</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/ride-02.jpeg" alt="Two machines, one love for the ride"><figcaption>Two machines, one love for the ride</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/ride-03.jpeg" alt="A quiet stop at Boga Lake"><figcaption>A quiet stop at Boga Lake</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/ride-04.jpeg" alt="Somewhere along the mountain road"><figcaption>Somewhere along the mountain road</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/ride-05.jpeg" alt="The road keeps calling"><figcaption>The road keeps calling</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/ride-06.jpeg" alt="A little closer to the clouds"><figcaption>A little closer to the clouds</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/ride-07.jpeg" alt="Chasing views, collecting memories"><figcaption>Chasing views, collecting memories</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/ride-08.jpeg" alt="A moment above the green valley"><figcaption>A moment above the green valley</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/ride-09.jpeg" alt="Finding my own horizon"><figcaption>Finding my own horizon</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/ride-10.jpeg" alt="The machine that takes me there"><figcaption>The machine that takes me there</figcaption></figure>
+</div></div></section>
+<div class="quote"><div class="wrap"><div class="kicker">The road is calling</div><p>“Collect moments.<br><span>Not just miles.</span>”</p></div></div>
+<section class="contact" id="contact"><div class="wrap contact-row"><div><div class="kicker">04 / Stay connected</div><h2>Every journey has a next chapter<span style="color:var(--orange)">.</span></h2><p>Thanks for stopping by. See you somewhere on the road.</p></div><div class="contact-links"><a class="cta" href="mailto:hello@example.com">Email me ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Salman Farsi</span><span>Beyond Roads, Beyond Limits.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
